@@ -1,0 +1,323 @@
+* {
+      margin: 0;
+      box-sizing: border-box;
+    
+}
+body{
+      background-color: rgb(255, 255, 255);
+      width: 100%;
+      height: 100%;
+}
+header{
+     
+      flex-direction: column;
+      
+}
+.inicio {
+
+      display: flex;
+      list-style-type: none;
+    
+      gap: 54px;
+      font-family: "Shippori Antique", sans-serif;
+      
+      
+}
+
+.inicio2 {
+      
+      list-style-type: none;
+      gap: 54px;
+      position: absolute;
+      top: 100px;
+
+}
+
+a {
+      color: black;
+      inline-size: none;
+      text-decoration: none;
+      
+}
+
+.imagem {
+  padding-left: 549px;
+    padding-top: 65px;
+    padding-right: -11px;
+}
+.header2{
+      background-color: red;
+     position: absolute;
+      height: 12%;
+      width: 100%;
+      font-size: 30px;
+      list-style-type: none;
+      display: flex;
+      inline-size: none;
+padding-left: 430px ;
+padding-top: 43px;
+font-family: "Shrikhand", serif;
+
+}
+
+.imagem2{
+      
+  padding-left: -29px;
+   padding-top: 63px;
+}
+.imagem3{
+    padding-top: 78px;
+   
+}
+.chinelos{
+      display: flex;
+      flex-direction: row;
+      padding: -10px;
+}
+.texto_chinelo{
+      padding-left: 143px;
+      padding-top: 50px;
+      font-size: 20px;
+      font-family: "Shippori Antique", sans-serif;
+      position: absolute;
+}
+.linha{
+      position: absolute;
+      padding-top:63px;
+      padding-left: 143px;
+}
+.promocao{
+      padding-top: 112px;
+      padding-left: 150px;
+     position: absolute;
+}
+.promocao2{
+      padding-top: 115px;
+    padding-left: 159px;
+     position: absolute;
+     font-family: "Shippori Antique", sans-serif;
+    color: white;
+    font-size: 10px;
+}
+.letras{
+      padding-top: 79px;
+      padding-left: 0px;
+}
+.letras_compra{
+      padding-top: 79px;
+      padding-left: 0px;
+}
+.letras_inicio{
+      padding-top: 79px;
+      padding-left: 0px;
+    
+}
+.logo {
+    padding-top: -14px;
+    border-radius:50%;
+   padding-left: 0px;
+}
+.pesquisar{
+    padding-top: 79px;
+    padding-left: 1588px;
+    Position: absolute;
+    border: none;
+    outline: none;
+
+}
+input[type="busca"] {
+    border: none;
+    outline: none;
+    font-size: 16px;
+    
+}
+.linha1{
+     padding-top: 91px;
+    padding-left: 1551px;
+    Position: absolute;
+}
+.linhape{
+      
+      padding-top: 131px;
+    padding-left: 546px;
+    position:absolute;
+   }
+   .chinelo{
+     
+   padding-top: 150px;
+    padding-left: 175px;
+    position: absolute;
+    
+   }
+.preco{
+     padding-top: 377px;
+    padding-left: 215px;
+    position: absolute;
+    font-family: "Shippori Antique", sans-serif;
+    text-decoration: bold;
+}
+.linhape2{
+      
+      padding-top: 536px;
+    padding-left: 546px;
+    position:absolute;
+    
+   }
+   .chinelo2{
+     
+   padding-top: 548px;
+    padding-left: 175px;
+    position: absolute;
+    
+   }
+.preco2{
+    padding-top: 775px;
+    padding-left: 215px;
+    position: absolute;
+    font-family: "Shippori Antique", sans-serif;
+    text-decoration: bold;
+}
+.promocao3{
+      padding-top: 536px;
+      padding-left: 150px;
+     position: absolute;
+}
+.promocao4{
+    padding-top: 539px;
+    padding-left: 159px;
+     position: absolute;
+     font-family: "Shippori Antique", sans-serif;
+    color: white;
+    font-size: 10px;
+}
+.promocao5{
+     padding-top: 112px;
+    padding-left: 724px;
+    position: absolute;
+}
+
+.promocao6{
+     padding-top: 115px;
+    padding-left: 734px;
+    position: absolute;
+    font-family: "Shippori Antique", sans-serif;
+    color: white;
+    font-size: 10px;
+}
+.chinelo3{
+     
+  padding-top: 150px;
+    padding-left: 818px;
+    position: absolute;
+    
+   }
+.preco3{
+   padding-top: 377px;
+    padding-left: 797px;
+    position: absolute;
+    font-family: "Shippori Antique", sans-serif;
+    text-decoration: bold;
+}
+.preco4{
+    padding-top: 208px;
+    padding-left: 77px;
+    font-family: "Shippori Antique", sans-serif;
+    text-decoration: bold;
+}
+.promocao7{
+     padding-top: 536px;
+    padding-left: 716px;
+    position: absolute;
+    
+     
+}
+.promocao8{
+    padding-top: -24px;
+    padding-left: 15px;
+     position: absolute;
+     font-family: "Shippori Antique", sans-serif;
+    color: rgb(0, 0, 0);
+    font-size: 10px;
+}
+.chinelo4{
+     
+    padding-top: 13px;
+    padding-left: 93px;
+    position: absolute;
+    
+}
+
+.linhape3{
+     padding-top: 128px;
+      padding-left: 1205px;
+      POSITION: absolute;
+}
+.chinelo5{
+     
+   padding-top: 137px;
+    padding-left: 1457px;
+    position: absolute;
+    
+}
+.promocao9{
+     padding-top: 112px;
+    padding-left: 1315px;
+    position: absolute;
+}
+.promocao10{
+    padding-top: 115px;
+    padding-left: 1326px;
+    position: absolute;
+    font-family: "Shippori Antique", sans-serif;
+    color: white;
+    font-size: 10px;
+}
+.preco5{
+   padding-top: 377px;
+    padding-left: 1471px;
+    position: absolute;
+    font-family: "Shippori Antique", sans-serif;
+    text-decoration: bold;
+}
+.linhape4{
+     padding-top: 536px;
+      padding-left: 1205px;
+      POSITION: absolute;
+}
+.chinelo6{
+     
+    padding-top: 548px;
+   padding-left: 1457px;
+    position: absolute;
+    
+}
+.promocao11{
+      padding-top: 536px;
+     padding-left: 1315px;
+    position: absolute;
+}
+.promocao12{
+    padding-top: 539px;
+    padding-left: 1326px;
+    position: absolute;
+    font-family: "Shippori Antique", sans-serif;
+    color: white;
+    font-size: 10px;
+}    
+.preco6{
+    padding-top: 775px;
+    padding-left: 1471px;
+    position: absolute;
+    font-family: "Shippori Antique", sans-serif;
+    text-decoration: bold;
+}
+
+footer {
+   background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding-top: 886px;
+    width: 100%;
+    
+    font-family: "Shippori Antique", sans-serif;
+}

@@ -1,0 +1,213 @@
+* {
+      margin: 0;
+      box-sizing: border-box;
+    
+}
+body{
+      background-color: rgb(255, 255, 255);
+      width: 100%;
+      height: 100%;
+}
+header{
+     
+      flex-direction: column;
+      
+}
+.inicio {
+
+      display: flex;
+      list-style-type: none;
+    
+      gap: 54px;
+      font-family: "Shippori Antique", sans-serif;
+      
+      
+}
+
+.inicio2 {
+      
+      list-style-type: none;
+      gap: 54px;
+      position: absolute;
+      top: 100px;
+
+}
+
+a {
+      color: black;
+      inline-size: none;
+      text-decoration: none;
+      
+}
+.logo {
+    padding-top: -14px;
+    border-radius:50%;
+   padding-left: 0px;
+}
+.imagem {
+  padding-left: 549px;
+    padding-top: 65px;
+    padding-right: -11px;
+}
+.imagem2{
+      
+  padding-left: -29px;
+   padding-top: 63px;
+}
+.imagem3{
+    padding-top: 78px;
+   
+}
+.letras{
+      padding-top: 79px;
+      padding-left: 0px;
+}
+.linha1{
+     padding-top: 91px;
+    padding-left: 1551px;
+    Position: absolute;
+}
+input[type="busca"] {
+    border: none;
+    outline: none;
+    font-size: 16px;
+    
+}
+.pesquisar{
+    padding-top: 79px;
+    padding-left: 1588px;
+    Position: absolute;
+    border: none;
+    outline: none;
+
+}
+main {
+    flex: 1;
+     font-family: "Shippori Antique", sans-serif;
+}
+
+
+.hero {
+    display: flex;
+    width: 100%;
+    height: calc(100vh - 120px);
+}
+
+.content-left {
+    flex: 1;
+    padding: 60px 50px;
+    background-color: #f9f9f9;
+    overflow-y: auto;
+    position: relative;
+}
+
+.content-right {
+
+    background-color: #e8e8e8;
+    display: flex;
+   
+    overflow: hidden;
+    padding-right:0px;
+}
+
+
+.breadcrumb {
+    font-size: 12px;
+    color: #888;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+
+
+.clouds-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 30px;
+    opacity: 0.6;
+}
+h1 {
+    font-size: 52px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #000;
+    line-height: 1.1;
+}
+
+
+.description {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 40px;
+    text-align: justify;
+}
+
+
+.info-section {
+    margin-bottom: 35px;
+}
+
+.info-section h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.info-text {
+    font-size: 16px;
+    color: #555;
+    margin: 0;
+}
+
+
+.product-image {
+   width: 100%;
+    height: 100%;
+    object-fit: cover;
+    padding-left: -35px;
+}
+
+
+footer {
+    background-color: #4a4a4a;
+    color: #ffffff;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 120px;
+}
+
+.footer-content p {
+    font-size: 13px;
+    margin: 5px 0;
+    font-weight: 600;
+}
+
+.page-indicator {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.page-indicator span {
+    cursor: pointer;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+.page-indicator span:hover {
+    opacity: 0.7;
+}
+.nuvem {
+    font-size: 48px;
+    animation: float 3s ease-in-out infinite;
+    height: 100px;
+    width: 174px;
+    gap: 50px;
+}
